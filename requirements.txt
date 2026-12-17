@@ -1,0 +1,4 @@
+fastembed>=0.7,<1
+pyarrow>=15,<24
+qdrant-client>=1.14,<2
+sentence-transformers>=3,<6
